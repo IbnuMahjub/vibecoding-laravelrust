@@ -10,6 +10,8 @@ pub struct User {
     pub name: String,
     pub email: String,
     pub email_verified_at: Option<Timestamp>,
+    #[default]
+    pub is_super_admin: bool,
     #[serde(skip)]
     pub password: PasswordHash,
     #[serde(skip)]

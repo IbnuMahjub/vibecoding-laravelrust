@@ -17,6 +17,19 @@ Laravel for Rust is a full-stack web framework built for ambitious applications.
 
 Laravel is accessible, powerful, and provides tools required for large, robust applications.
 
+## Local authentication
+
+Run the migrations and seed the database to create the local super-admin account:
+
+```shell
+laravel migrate
+laravel db:seed
+```
+
+Open `/login` to sign in; successful logins go to `/dashboard`, where you can log out.
+The development seed account is `mrxnunu@gmail.com` with password `030602`. Change this
+password before using the application in production.
+
 ## Learning Laravel
 
 Laravel for Rust has extensive and thorough [documentation](https://laravel.com/rust/docs), making it a breeze to get started with the framework. If you're new to Laravel for Rust, start with the [installation guide](https://laravel.com/rust/docs/installation).
